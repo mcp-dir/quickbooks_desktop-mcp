@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/quickbooks_desktop-mcp",
+  "title": "MCP.AI connector for QuickBooks Desktop (unofficial)",
+  "description": "Unofficial QuickBooks Desktop MCP (Pro, Premier, Enterprise) via the Web Connector. By MCP.AI.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/quickbooks_desktop-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_quickbooks_desktop"
+    }
+  ]
+}

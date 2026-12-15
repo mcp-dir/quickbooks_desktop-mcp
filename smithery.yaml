@@ -1,0 +1,37 @@
+# Smithery configuration for MCP.AI connector for QuickBooks Desktop
+# Schema: https://smithery.ai/docs/build/project-config
+# Remote HTTP MCP — server hosted at https://api.mcp.ai/p_quickbooks_desktop
+
+name: quickbooks_desktop-mcp
+displayName: "MCP.AI connector for QuickBooks Desktop"
+description: >
+  Conecte o **QuickBooks Desktop** (Pro, Premier e Enterprise) ao Claude, ChatGPT e agentes de IA. Consulte faturas, contas a pagar, clientes e estoque, rode 93 relatórios e crie lançamentos, direto do arquivo da empresa. Funciona pelo QuickBooks Web Connector, que já vem com o QuickBooks: nada novo para instalar.
+
+version: 0.1.0
+license: MIT
+homepage: https://github.com/mcp-dir/quickbooks_desktop-mcp
+repository: https://github.com/mcp-dir/quickbooks_desktop-mcp
+
+tags:
+  - quickbooks
+  - quickbooks-desktop
+  - quickbooks-enterprise
+  - qbxml
+  - web-connector
+  - accounting
+  - bookkeeping
+  - finance
+
+# Remote HTTP MCP — sem startCommand local (servidor já hospedado)
+startCommand:
+  type: http
+  url: https://api.mcp.ai/p_quickbooks_desktop
+
+auth:
+  type: oauth2
+  resourceMetadataUrl: https://api.mcp.ai/p_quickbooks_desktop/.well-known/oauth-protected-resource
+  fallback:
+    type: agent-auth
+    description: >
+      Para clientes sem OAuth 2.1. O agente expõe uma tool authenticate(token).
+      Usuário gera o JWT em https://app.mcp.ai/agent-auth e cola no chat.

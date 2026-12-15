@@ -1,0 +1,14 @@
+# Changelog
+
+Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](https://semver.org/).
+
+## [Unreleased]
+
+## [0.1.0] — 2026-06-10
+
+### Adicionado
+- Lançamento público do repositório
+- 65 ferramentas: `quickbooks_desktop_list_company_files`, `quickbooks_desktop_status`, `quickbooks_desktop_company`, `quickbooks_desktop_list_customers`, `quickbooks_desktop_list_vendors`, `quickbooks_desktop_list_employees`, `quickbooks_desktop_list_other_names`, `quickbooks_desktop_list_accounts`, `quickbooks_desktop_list_items`, `quickbooks_desktop_list_inventory_items`, `quickbooks_desktop_list_service_items`, `quickbooks_desktop_list_assembly_items`, `quickbooks_desktop_list_classes`, `quickbooks_desktop_list_terms`, `quickbooks_desktop_list_payment_methods`, `quickbooks_desktop_list_sales_reps`, `quickbooks_desktop_list_sales_tax_codes`, `quickbooks_desktop_list_customer_types`, `quickbooks_desktop_list_vendor_types`, `quickbooks_desktop_list_job_types`, `quickbooks_desktop_list_price_levels`, `quickbooks_desktop_list_currencies`, `quickbooks_desktop_list_inventory_sites`, `quickbooks_desktop_list_units_of_measure`, `quickbooks_desktop_list_ship_methods`, `quickbooks_desktop_list_templates`, `quickbooks_desktop_list_todos`, `quickbooks_desktop_list_vehicles`, `quickbooks_desktop_list_payroll_wage_items`, `quickbooks_desktop_list_workers_comp_codes`, `quickbooks_desktop_list_invoices`, `quickbooks_desktop_list_estimates`, `quickbooks_desktop_list_sales_orders`, `quickbooks_desktop_list_sales_receipts`, `quickbooks_desktop_list_credit_memos`, `quickbooks_desktop_list_received_payments`, `quickbooks_desktop_list_statement_charges`, `quickbooks_desktop_list_bills`, `quickbooks_desktop_list_bill_payment_checks`, `quickbooks_desktop_list_bill_payment_credit_cards`, `quickbooks_desktop_list_vendor_credits`, `quickbooks_desktop_list_purchase_orders`, `quickbooks_desktop_list_item_receipts`, `quickbooks_desktop_list_checks`, `quickbooks_desktop_list_credit_card_charges`, `quickbooks_desktop_list_credit_card_credits`, `quickbooks_desktop_list_deposits`, `quickbooks_desktop_list_transfers`, `quickbooks_desktop_list_journal_entries`, `quickbooks_desktop_list_sales_tax_payments`, `quickbooks_desktop_list_inventory_adjustments`, `quickbooks_desktop_list_build_assemblies`, `quickbooks_desktop_list_inventory_transfers`, `quickbooks_desktop_list_time_entries`, `quickbooks_desktop_list_vehicle_mileage`, `quickbooks_desktop_list_transactions`, `quickbooks_desktop_query`, `quickbooks_desktop_report`, `quickbooks_desktop_describe`, `quickbooks_desktop_qbxml_read`, `quickbooks_desktop_create`, `quickbooks_desktop_update`, `quickbooks_desktop_delete`, `quickbooks_desktop_void`, `quickbooks_desktop_qbxml_write`
+- Manifestos pra Claude Desktop, Cursor e VS Code (config única, auth em runtime)
+- Skill geral pra agentes (`quickbooks_desktop-mcp`)
+- Documentação PT-BR + README EN
